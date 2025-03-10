@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "layout-debug",
+    "version": "1.0",
+    "description": "CSS tool",
+    "permissions": ["storage", "activeTab", "scripting"],
+    "background": {
+        "service_worker": "src/background.js"
+    },
+    "action": {
+        "default_icon": "/src/assets/images/icons8-inspect-element-48.png"
+    }
+}
