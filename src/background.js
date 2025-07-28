@@ -56,8 +56,6 @@ function toggleLayoutDebug() {
                 background-color: rgba(0, 123, 255, 0.1) !important;
                 outline-width: 2px !important;
                 outline-color: rgba(0, 123, 255, 0.8) !important;
-                position: relative !important;
-                z-index: 1000 !important;
             }
 
             body.layoutDebug .layoutDebug-hidden {
