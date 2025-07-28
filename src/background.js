@@ -27,39 +27,87 @@ function toggleLayoutDebug() {
         style.id = "layoutDebug-style";
         style.innerHTML = `
             body.layoutDebug * {
-                outline: 1px solid rgba(0, 123, 255, 0.5) !important;
+                outline: 1px solid rgba(0, 0, 255, 0.2) !important;
                 outline-offset: -1px !important;
             }
 
-            body.layoutDebug nav *,
+            /* 🟡 Header/Footer/Nav */
             body.layoutDebug header *,
+            body.layoutDebug nav *,
             body.layoutDebug footer * {
-                outline-color: rgba(255, 193, 7, 0.7) !important;
+                outline-color: rgba(255, 193, 7, 0.6) !important;
             }
 
+            /* 🟢 Main Content Areas */
             body.layoutDebug main *,
-            body.layoutDebug article *,
-            body.layoutDebug section * {
+            body.layoutDebug section *,
+            body.layoutDebug article * {
                 outline-color: rgba(40, 167, 69, 0.6) !important;
             }
 
+            /* 🔴 Aside / Sidebar */
+            body.layoutDebug aside * {
+                outline-color: rgba(220, 53, 69, 0.6) !important;
+            }
+
+            /* 💖 Interactive Elements */
             body.layoutDebug button,
             body.layoutDebug input,
             body.layoutDebug select,
             body.layoutDebug textarea,
             body.layoutDebug a {
-                outline-color: rgba(255, 0, 115, 0.8) !important;
-                outline-width: 2px !important;
+                outline: 2px solid rgba(255, 0, 115, 0.7) !important;
+                border-radius: 2px !important;
             }
 
+            /* 🟣 Media + Forms */
+            body.layoutDebug img *,
+            body.layoutDebug svg *,
+            body.layoutDebug video *,
+            body.layoutDebug audio *,
+            body.layoutDebug picture *,
+            body.layoutDebug form *,
+            body.layoutDebug fieldset *,
+            body.layoutDebug legend *,
+            body.layoutDebug label * {
+                outline-color: rgba(111, 66, 193, 0.5) !important;
+            }
+
+            /* 🔶 Tables */
+            body.layoutDebug table *,
+            body.layoutDebug tr *,
+            body.layoutDebug td *,
+            body.layoutDebug th *,
+            body.layoutDebug thead *,
+            body.layoutDebug tbody *,
+            body.layoutDebug tfoot * {
+                outline-color: rgba(255, 87, 34, 0.4) !important;
+            }
+
+            /* 🔷 Text and Grouping Elements */
+            body.layoutDebug div *,
+            body.layoutDebug span *,
+            body.layoutDebug p *,
+            body.layoutDebug ul *,
+            body.layoutDebug ol *,
+            body.layoutDebug li *,
+            body.layoutDebug dl *,
+            body.layoutDebug dt *,
+            body.layoutDebug dd * {
+                outline-color: rgba(0, 123, 255, 0.4) !important;
+            }
+
+            /* 💠 App Root Containers */
+            body.layoutDebug #root,
+            body.layoutDebug #app,
+            body.layoutDebug [id^="__next"] {
+                outline: 3px dashed rgba(0, 255, 255, 0.7) !important;
+            }
+
+            /* ✨ Hover Effect */
             body.layoutDebug *:hover {
-                background-color: rgba(0, 123, 255, 0.1) !important;
-                outline-width: 2px !important;
-                outline-color: rgba(0, 123, 255, 0.8) !important;
-            }
-
-            body.layoutDebug .layoutDebug-hidden {
-                display: none !important;
+                box-shadow: 0 1px 1px hsla(0, 0%, 0%, 0.05), 0 2px 4px hsla(0, 0%, 0%, 0.05), 0 4px 8px hsla(0, 0%, 0%, 0.05) !important;
+                z-index: 9999;
             }
         `;
         document.head.appendChild(style);
