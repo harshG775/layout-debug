@@ -57,7 +57,6 @@ function toggleLayoutDebug() {
             body.layoutDebug textarea,
             body.layoutDebug a {
                 outline: 2px solid rgba(255, 0, 115, 0.7) !important;
-                border-radius: 2px !important;
             }
 
             /* 🟣 Media + Forms */
