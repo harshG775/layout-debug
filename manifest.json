@@ -3,11 +3,21 @@
     "name": "layout-debug",
     "version": "1.0",
     "description": "CSS tool",
+    "icons": {
+        "16": "src/assets/images/icon-16.png",
+        "32": "src/assets/images/icon-32.png",
+        "48": "src/assets/images/icon-48.png",
+        "128": "src/assets/images/icon-128.png"
+    },
     "permissions": ["storage", "activeTab", "scripting"],
     "background": {
         "service_worker": "src/background.js"
     },
     "action": {
-        "default_icon": "/src/assets/images/icons8-inspect-element-48.png"
+        "default_icon": {
+            "16": "src/assets/images/icon-16.png",
+            "32": "src/assets/images/icon-32.png",
+            "48": "src/assets/images/icon-48.png"
+        }
     }
 }
