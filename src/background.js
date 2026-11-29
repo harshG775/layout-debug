@@ -41,21 +41,33 @@ function toggleLayoutDebug() {
                 outline-offset: -1px !important;
             }
 
+            body.layoutDebug :where(div, span, p, ul, ol, li, dl, dt, dd),
+            body.layoutDebug :where(div, span, p, ul, ol, li, dl, dt, dd) * {
+                outline-color: rgba(0, 123, 255, 0.4) !important;
+            }
+
             /* 🟡 Header/Footer/Nav */
+            body.layoutDebug header,
             body.layoutDebug header *,
+            body.layoutDebug nav,
             body.layoutDebug nav *,
+            body.layoutDebug footer,
             body.layoutDebug footer * {
                 outline-color: rgba(255, 193, 7, 0.6) !important;
             }
 
             /* 🟢 Main Content Areas */
+            body.layoutDebug main,
             body.layoutDebug main *,
+            body.layoutDebug section,
             body.layoutDebug section *,
+            body.layoutDebug article,
             body.layoutDebug article * {
                 outline-color: rgba(40, 167, 69, 0.6) !important;
             }
 
             /* 🔴 Aside / Sidebar */
+            body.layoutDebug aside,
             body.layoutDebug aside * {
                 outline-color: rgba(220, 53, 69, 0.6) !important;
             }
@@ -70,40 +82,15 @@ function toggleLayoutDebug() {
             }
 
             /* 🟣 Media + Forms */
-            body.layoutDebug img *,
-            body.layoutDebug svg *,
-            body.layoutDebug video *,
-            body.layoutDebug audio *,
-            body.layoutDebug picture *,
-            body.layoutDebug form *,
-            body.layoutDebug fieldset *,
-            body.layoutDebug legend *,
-            body.layoutDebug label * {
+            body.layoutDebug :where(img, svg, video, audio, picture, form, fieldset, legend, label),
+            body.layoutDebug :where(img, svg, video, audio, picture, form, fieldset, legend, label) * {
                 outline-color: rgba(111, 66, 193, 0.5) !important;
             }
 
             /* 🔶 Tables */
-            body.layoutDebug table *,
-            body.layoutDebug tr *,
-            body.layoutDebug td *,
-            body.layoutDebug th *,
-            body.layoutDebug thead *,
-            body.layoutDebug tbody *,
-            body.layoutDebug tfoot * {
+            body.layoutDebug :where(table, tr, td, th, thead, tbody, tfoot),
+            body.layoutDebug :where(table, tr, td, th, thead, tbody, tfoot) * {
                 outline-color: rgba(255, 87, 34, 0.4) !important;
-            }
-
-            /* 🔷 Text and Grouping Elements */
-            body.layoutDebug div *,
-            body.layoutDebug span *,
-            body.layoutDebug p *,
-            body.layoutDebug ul *,
-            body.layoutDebug ol *,
-            body.layoutDebug li *,
-            body.layoutDebug dl *,
-            body.layoutDebug dt *,
-            body.layoutDebug dd * {
-                outline-color: rgba(0, 123, 255, 0.4) !important;
             }
 
             /* 💠 App Root Containers */
